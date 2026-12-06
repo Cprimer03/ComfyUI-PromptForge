@@ -1,0 +1,53 @@
+{
+  "_说明": "promptforge/registry.builtin.json 的格式示例，复制成 registry.builtin.json 再改。字段含义见 docs/workflows.md。本文件只是模板，指向的工作流/节点 id 都是虚构的。",
+  "workflows": [
+    {
+      "id": "w1",
+      "code": "W1",
+      "label": "示例-单段-立绘",
+      "file": "sample-txt2img.json",
+      "family": "anima",
+      "dialect": "anima_full",
+      "mode": "single",
+      "desc": "单段提示词工作流 · 1024×1536",
+      "pos": [12, 0],
+      "neg": [13, 0],
+      "latent": 14,
+      "seeds": [15],
+      "saves": [18],
+      "ref": null,
+      "lora": [20],
+      "size": [1024, 1536],
+      "est": 50,
+      "nsfw": true,
+      "nsfw_note": "可选：写清这套为什么能/不能，下次不用重试"
+    },
+    {
+      "id": "w2",
+      "code": "W2",
+      "label": "示例-分段选择器",
+      "file": "sample-segments.json",
+      "family": "anima",
+      "dialect": "anima_segments",
+      "mode": "segments",
+      "desc": "选择器节点分段喂词 · 只改有意见的那几段",
+      "targets": {
+        "quality": [[30, 0, "replace"]],
+        "character": [[31, 0, "replace"]],
+        "clothing": [[32, 0, "replace"]],
+        "pose": [[33, 0, "replace"]],
+        "background": [[34, 0, "replace"]]
+      },
+      "pos": [30, 0],
+      "neg": [36, 0],
+      "latent": 38,
+      "seeds": [39],
+      "saves": [42],
+      "ref": null,
+      "lora": [28],
+      "size": [832, 1216],
+      "est": 90,
+      "nsfw": null
+    }
+  ]
+}

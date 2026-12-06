@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------- 私有：不进仓库
+# 工作流 JSON、两份注册表、角色锚点、本机配置 —— 克隆下来按自己的机器重扫
+workflows/
+promptforge/registry.builtin.json
+promptforge/registry.generated.json
+character.json
+pf.local.json
+
+# 本地资料与归档（个人工作流、一次性实验脚本）
+_local/
+
+# ---------------------------------------------------------------- 运行产物
+out/
+dist/
+refs/
+samples/
+样片/
+_rejected/
+_attic*/
+docs/工作流目录_自动.md
+
+# ---------------------------------------------------------------- 缓存与日志
+__pycache__/
+*.py[cod]
+*.log
+promptforge/cache/
+
+# ---------------------------------------------------------------- 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

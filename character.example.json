@@ -1,0 +1,25 @@
+{
+  "anchor": "your_character_trigger",
+  "appearance": [
+    "silver hair",
+    "short hair",
+    "red eyes",
+    "hair ribbon"
+  ],
+  "clothing": [
+    "white shirt",
+    "black skirt",
+    "kneehighs",
+    "loafers"
+  ],
+  "pose": [
+    "standing",
+    "looking at viewer",
+    "closed mouth"
+  ],
+  "negative": [
+    "animal ears",
+    "tail"
+  ],
+  "palette": "(muted desaturated colors, pale washed-out tones:1.15), soft diffused lighting, bloom, high key"
+}
